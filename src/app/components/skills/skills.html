@@ -1,0 +1,31 @@
+<section id="skills" class="section skills-section">
+  <div class="container">
+    <span class="section-label">The Toolkit</span>
+    <h2 class="section-title">Curious by <span class="highlight">default</span>.</h2>
+
+    <div class="skills-grid">
+      @for (group of skillGroups; track group.title) {
+        <div class="skill-group card">
+          <h3 class="skill-group-title">{{ group.title }}</h3>
+          <div class="skill-items">
+            @for (item of group.items; track item) {
+              <span class="skill-item">{{ item }}</span>
+            }
+          </div>
+        </div>
+      }
+    </div>
+
+    <div class="education-card card">
+      <div class="edu-info">
+        <span class="section-label" style="margin-bottom: 8px;">Education</span>
+        <h3>Vignan Institute of Information Technology</h3>
+        <p>BTech · Computer Science (AI &amp; Data Science) · 2022 — Present</p>
+      </div>
+      <div class="edu-cgpa">
+        <span class="cgpa-value">8.75</span>
+        <span class="cgpa-label">CGPA</span>
+      </div>
+    </div>
+  </div>
+</section>
